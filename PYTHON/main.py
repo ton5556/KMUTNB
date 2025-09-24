@@ -46,6 +46,7 @@ def load_data(dataset_folder):
                     scores = {k.strip(): float(v.strip()) for k, v in scores.items()}     #ลบช่องว่างรอบๆ key และ value แล้วแปลง value เป็น float
 
                 known_face_encodings.append(face_encoding)       #เพิ่ม encoding ใบหน้าที่ได้ลงใน list ของ known_face_encodings
+            #เมธอดของลิสต์ ที่ใช้สำหรับ เพิ่มองค์ประกอบเพียงหนึ่งเดียว ลงท้ายลิสต์ที่มีอยู่เดิม 
                 known_face_names.append(person_name)             #เพิ่มชื่อบุคคล (ชื่อโฟลเดอร์) ลงใน list ของ known_face_names
                 all_scores[person_name] = scores                 #เพิ่มคะแนนของบุคคลนั้นลงใน dictionary ของ all_scores โดยใช้ชื่อบุคคลเป็น key และ dictionary ของคะแนนเป็น value
 
