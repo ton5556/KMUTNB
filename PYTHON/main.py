@@ -75,5 +75,5 @@ def main():
 
     # add additional functionality 
 
-if __name__ == "__main__":
+if __name__ == "__main__": #global variable 
     main()
