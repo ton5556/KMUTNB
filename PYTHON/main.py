@@ -49,7 +49,9 @@ def load_data(dataset_folder):
                 known_face_names.append(person_name)             #เพิ่มชื่อบุคคล (ชื่อโฟลเดอร์) ลงใน list ของ known_face_names
                 all_scores[person_name] = scores                 #เพิ่มคะแนนของบุคคลนั้นลงใน dictionary ของ all_scores โดยใช้ชื่อบุคคลเป็น key และ dictionary ของคะแนนเป็น value
 
-            except Exception as e:                               #จับข้อผิดพลาดที่อาจเกิดขึ้นระหว่างการโหลดข้อมูล
+            except Exception as e:          #จับข้อผิดพลาดที่อาจเกิดขึ้นระหว่างการโหลดข้อมูล
+        #except จะเป็นส่วนที่ใช้ในการจัดการหรือตอบสนองต่อข้อผิดพลาดที่เกิดขึ้น
+                
                 print(f"Error loading {person_name}: {e}")       #แสดงข้อความข้อผิดพลาดพร้อมชื่อบุคคลที่เกิดปัญหา
 
     return known_face_encodings, known_face_names, all_scores    #คืนค่า list ของ known_face_encodings, known_face_names และ dictionary ของ all_scores
